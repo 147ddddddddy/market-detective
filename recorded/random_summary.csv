@@ -1,0 +1,2 @@
+period,one_way_bps,seed,runs,trades,mean_usd,median_usd,std_usd,min_usd,max_usd,mean_reversion_usd,strictly_higher
+2000-2015,0,42,1000,351,10057.06,9856.17,1949.85,4798.54,20006.16,14524.67,23

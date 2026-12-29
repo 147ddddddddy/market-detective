@@ -1,0 +1,5 @@
+strategy,final_usd,return_pct,cagr_pct,max_drawdown_pct
+Buy and hold,40017.29,300.17,14.87,-33.72
+Mean reversion,12342.09,23.42,2.13,-14.30
+MA50 trend,21220.29,112.20,7.81,-17.90
+Random,9343.13,-6.57,-0.68,-12.61
